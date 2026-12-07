@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kwirkylab/kwirkylab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🧪 Kwirky Lab
 
-Here are some ideas to get you started:
+**쿼키의 AI 실험실** · 재밌는 아이디어를 AI로 만들어 보는 곳
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Quirky ideas, brewed with AI.*
+
+</div>
+
+---
+
+### 🔬 여기서 하는 일
+- 🤖 AI로 작고 재밌는 도구 만들기
+- 🧫 떠오른 아이디어를 바로 실험해 보기
+- 📒 실험 결과를 기록하고 나누기
+
+### ⚗️ 지금 실험 중
+> 첫 번째 실험을 준비하고 있어요. 곧 이곳에 올라와요!
+
+<div align="center">
+
+*실패도 실험 결과예요* 🫧
+
+</div>
